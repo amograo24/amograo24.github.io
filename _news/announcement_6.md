@@ -1,8 +1,7 @@
 ---
 layout: post
-date: 2026-03-26
+date: 2026-11-07
 inline: true
 related_posts: false
 ---
-
-Happy to be serving as a Reviewer for [MICCAI 2026](https://conferences.miccai.org/2026/en/default.asp)!
+Our work introducing anatomy-guided JEPA for neurodegenerative representation learning will be featured as a spotlight at [ML4H'26](https://ml4h.ahli.cc/attend/accepted-papers/#spotlights) (co-located with NeurIPS) 🇦🇺! 
